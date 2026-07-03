@@ -1,15 +1,19 @@
 # Jarvis AI Assistant
 
-Jarvis AI Assistant is a Python-based AI assistant developed as a learning project to explore conversational AI, desktop applications, and AI integrations.
+Jarvis AI Assistant is a Python-based AI assistant developed as a personal learning project to explore conversational AI, desktop application development, and AI integrations.
 
-## Features
+## Current Features
 
 - AI-powered chatbot
 - Real-time web search
 - AI image generation
-- Desktop GUI
-- Modular backend architecture
-- Speech recognition and text-to-speech (currently under development)
+- Modular backend structure
+
+## In Progress
+
+- Frontend GUI improvements
+- Voice interaction (Speech-to-Text & Text-to-Speech)
+- Performance optimization and bug fixes
 
 ## Tech Stack
 
@@ -32,43 +36,38 @@ Requirements.txt
 
 ## Installation
 
-1. Clone the repository
-
+1. Clone the repository:
 ```bash
 git clone https://github.com/Shadab6996/ms_AI.git
 cd ms_AI
 ```
 
-2. Install dependencies
-
+2. Install dependencies:
 ```bash
 pip install -r Requirements.txt
 ```
 
-3. Create a `.env` file and add your API keys.
+3. Create a `.env` file with your API keys:
 
 ```env
 COHERE_API_KEY=your_api_key
 GROQ_API_KEY=your_api_key
 ```
 
-4. Run the application
-
+4. Run the project:
 ```bash
 python main.py
 ```
 
-## Current Status
+## Project Status
 
-This project is actively under development. Core chatbot, real-time search, and AI image generation are implemented. Voice interaction features are still being refined and may not work as expected.
+🚧 This project is currently under active development.
 
-## Learning Goals
+The backend modules are the primary focus and are functional, while the frontend interface and voice features are still being developed. New features and improvements will continue to be added over time.
 
-This project was built to strengthen my understanding of:
-- Python application development
-- AI API integration
-- Desktop GUI development
-- Modular software architecture
+## Purpose
+
+This project was built to improve my skills in Python, AI application development, API integration, and software architecture through hands-on development.
 
 ## Author
 
