@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Text to Speech</title>
+</head>
+<body>
+    <p id="text"></p>
+    <script>
+        function speak(text) {
+            let msg = new SpeechSynthesisUtterance(text);
+            msg.lang = "en-US";
+            window.speechSynthesis.speak(msg);
+        }
+    </script>
+</body>
+</html>

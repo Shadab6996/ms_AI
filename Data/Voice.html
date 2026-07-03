@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Text to Speech</title>
+</head>
+<body>
+    <h2>Text to Speech Engine</h2>
+    <textarea id="input" rows="4" cols="50" placeholder="Enter text here"></textarea><br>
+    <button onclick="speak()">Speak</button>
+    <script>
+        function speak() {
+            const text = document.getElementById("input").value;
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = "en-US";
+            speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
