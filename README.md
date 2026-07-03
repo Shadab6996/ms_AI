@@ -1,90 +1,221 @@
-# MS AI
+# 🤖 MS AI
 
-MS AI is a Python-based AI assistant developed as a personal learning project to explore conversational AI, API integration, and desktop application development. The project focuses on building an intelligent assistant capable of answering queries, performing real-time searches, and generating AI-powered images.
+An AI-powered desktop assistant built with Python that combines Large Language Models (LLMs), automation, real-time web search, and AI utilities into a modular application. MS AI aims to simplify everyday tasks through intelligent automation while maintaining a scalable and extensible architecture.
 
-> **Project Status:** 🚧 Under Active Development
+> **🚧 Project Status:** Active Development
+> The project is currently under active development. The backend is functional, while the **Frontend (GUI)** and **Voice Assistant** modules are still being developed.
 
-## Features
+---
 
-- 🤖 AI-powered chatbot
-- 🔍 Real-time web search
-- 🎨 AI image generation
-- 🏗️ Modular backend architecture
-- 💻 Desktop application
+## ✨ Features
 
-## Currently in Progress
+* 🤖 AI-powered chatbot
+* 🌐 Real-time web search
+* 🖼️ AI image generation
+* ⚙️ Desktop automation
+* 🧠 Groq LLM integration
+* ✨ Cohere AI integration
+* 📂 Modular backend architecture
+* 🔒 Environment variable support
 
-- 🎤 Speech-to-Text integration
-- 🔊 Text-to-Speech functionality
-- 🖥️ Frontend improvements
-- 🐞 Bug fixes and performance optimization
+---
 
-## Tech Stack
+## 🚧 Currently Under Development
 
-- Python
-- Cohere API
-- Groq API
-- PyQt5
-- HTML/CSS (Frontend)
+The following features are actively being developed:
 
-## Project Structure
+* 🎨 Modern Desktop GUI
+* 🎤 Voice Assistant
+* 🗣️ Speech Recognition
+* 🔊 Text-to-Speech
+* 💬 Improved Conversation Management
+* ⚡ Performance Optimizations
+* 🔌 Additional Automation Modules
 
-```
+---
+
+## 🛠️ Tech Stack
+
+* Python
+* Groq API
+* Cohere API
+* PyQt5 *(GUI - In Progress)*
+* Selenium
+* Requests
+* BeautifulSoup4
+* Pillow
+* python-dotenv
+
+---
+
+## 📁 Project Structure
+
+```text
 MS_AI/
+│
 ├── Backend/
-├── frontend/
+│   ├── Automation.py
+│   ├── Chatbot.py
+│   ├── ImageGeneration.py
+│   ├── Model.py
+│   ├── RealtimeSearchEngine.py
+│   ├── SpeechToText.py      # In Progress
+│   └── TextToSpeech.py      # In Progress
+│
+├── frontend/                # GUI Under Development
+│
 ├── Data/
-├── Requirements.txt
+│
 ├── main.py
-└── .env (not included)
+├── Requirements.txt
+├── .env
+└── README.md
 ```
 
-## Installation
+---
 
-### 1. Clone the repository
+## 🚀 Getting Started
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Shadab6996/ms_AI.git
 cd ms_AI
 ```
 
-### 2. Install dependencies
+### 2. Create a Virtual Environment
+
+**Windows**
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS**
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
 
 ```bash
 pip install -r Requirements.txt
 ```
 
-### 3. Create a `.env` file
+### 4. Configure Environment Variables
 
-Add your API keys:
+Create a `.env` file in the project root.
+
+Example:
 
 ```env
-COHERE_API_KEY=your_cohere_api_key
 GROQ_API_KEY=your_groq_api_key
+COHERE_API_KEY=your_cohere_api_key
 ```
 
-### 4. Run the project
+Add any additional API keys required for the project.
+
+### 5. Run the Project
 
 ```bash
 python main.py
 ```
 
-## Disclaimer
+---
 
-This project is currently under active development. Some features, including voice interaction and parts of the frontend, are still being implemented and may not function as expected.
+## 📦 Dependencies
 
-## Learning Objectives
+Some of the libraries used in this project include:
 
-This project was built to strengthen my understanding of:
+* PyQt5
+* Groq
+* Cohere
+* Selenium
+* webdriver-manager
+* Requests
+* BeautifulSoup4
+* Pillow
+* python-dotenv
+* AppOpener
+* keyboard
+* pygame
 
-- Python development
-- AI application development
-- API integration
-- Desktop application development
-- Modular software architecture
+Install all dependencies using:
 
-## Author
+```bash
+pip install -r Requirements.txt
+```
+
+---
+
+## 📸 Screenshots
+
+Screenshots and demonstrations of the application will be added once the GUI is completed.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository.
+2. Create a new feature branch.
+
+```bash
+git checkout -b feature-name
+```
+
+3. Commit your changes.
+
+```bash
+git commit -m "Add new feature"
+```
+
+4. Push your changes.
+
+```bash
+git push origin feature-name
+```
+
+5. Open a Pull Request.
+
+---
+
+## 🐞 Issues
+
+Found a bug or have a feature request? Feel free to open an issue in this repository.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License**.
+
+---
+
+## 👨‍💻 Author
 
 **Mohd Shadab**
 
 GitHub: https://github.com/Shadab6996
+
+Repository: https://github.com/Shadab6996/ms_AI
+
+---
+
+## ⭐ Support
+
+If you found this project useful, please consider giving it a **⭐ Star** on GitHub.
+
+Your support helps the project grow and motivates future development.
+
+---
+
+<div align="center">
+
+**Made with ❤️ by Mohd Shadab**
+
+</div>
